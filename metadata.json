@@ -1,0 +1,6 @@
+{
+  "name": "AeroCheck",
+  "description": "Local and urban air quality testing, live pollutant concentration monitoring, health advisories, and interactive AQI mapping.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
